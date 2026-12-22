@@ -31,6 +31,10 @@ jobs:
           # Public address of the site (the Pages custom domain). The repository
           # variable PR_BASE_URL overrides it if ever needed.
           PR_BASE_URL: ${{ vars.PR_BASE_URL || 'https://profromandie.ch' }}
+          # Optional. Sale link and price of the complete guide. Empty means the guide
+          # page says it is not on sale yet.
+          PR_GUIDE_URL: ${{ vars.PR_GUIDE_URL }}
+          PR_GUIDE_PRICE: ${{ vars.PR_GUIDE_PRICE }}
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
