@@ -398,7 +398,7 @@ def render_article(page):
         else:
             parts.append(f'<a class="next" href="{href(cur_file, lang, "home")}"><span class="k">{esc(ui["home"])}</span>'
                          f'<span class="t">{esc(ui["back_home"])}</span></a>')
-    if page.get("ai_note", True):
+    if page.get("ai_note", False):
         parts.append(f'<p class="ai-note">{esc(ui["ai_note"])}</p>')
     parts.append("</main>\n")
     parts.append(footer(page, cur_file))
