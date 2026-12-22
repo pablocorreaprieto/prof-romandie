@@ -34,6 +34,10 @@ LANGS = [l for l in ["fr", "en", "es", "it"] if (ROOT / "content" / l / "home.ym
 PREVIEW = "--preview" in sys.argv
 OUT = ROOT / ("preview" if PREVIEW else "site")
 CONTACT = os.environ.get("PR_CONTACT_EMAIL", "").strip()
+# Paid guide. Without PR_GUIDE_URL the guide page says it is not on sale yet and points to the
+# contact address. With it, the page shows a buy button, and PR_GUIDE_PRICE if set (e.g. "CHF 29").
+GUIDE_URL = os.environ.get("PR_GUIDE_URL", "").strip()
+GUIDE_PRICE = os.environ.get("PR_GUIDE_PRICE", "").strip()
 
 # Same person as on pablocorreaprieto.ch: "id" is the @id of the Person in that site's JSON-LD,
 # so search engines can tie the guide and the personal site to one author.
@@ -58,6 +62,8 @@ UI = {
         "nf_title": "Page introuvable", "photo_alt": "Pablo Correa Prieto",
         "no_contact": "l’adresse publiée sur {link}",
         "contact_url": "https://pablocorreaprieto.ch/#contact",
+        "guide_buy": "Obtenir le guide complet", "guide_format": "PDF, en français",
+        "guide_soon": "Le guide complet n’est pas encore en vente. Écrivez-moi à {contact} et je vous préviens le jour de sa sortie.",
     },
     "en": {
         "locale": "en_GB", "lang_name": "English", "brand_tag": "teaching in French-speaking Switzerland",
@@ -73,6 +79,8 @@ UI = {
         "nf_title": "Page not found", "photo_alt": "Pablo Correa Prieto",
         "no_contact": "the address published on {link}",
         "contact_url": "https://pablocorreaprieto.ch/en/#contact",
+        "guide_buy": "Get the complete guide", "guide_format": "PDF, in English",
+        "guide_soon": "The complete guide is not on sale yet. Write to me at {contact} and I will tell you the day it comes out.",
     },
     "es": {
         "locale": "es_ES", "lang_name": "Español", "brand_tag": "dar clase en la Suiza francófona",
@@ -132,6 +140,19 @@ def load_lang(lang):
 SITE = {lang: load_lang(lang) for lang in LANGS}
 
 
+def has(lang, pid):
+    return pid in SITE[lang]
+
+
+def langs_of(pid):
+    """Languages in which this page exists."""
+    return [l for l in LANGS if has(l, pid)]
+
+
+def default_lang(pid):
+    return "fr" if has("fr", pid) else langs_of(pid)[0]
+
+
 def file_of(lang, pid):
     prefix = "" if lang == "fr" else f"{lang}/"
     if pid == "home":
@@ -161,6 +182,15 @@ def asset(cur_file, path):
 
 def esc(s):
     return html.escape(str(s), quote=True)
+
+
+def guide_cta_html(lang):
+    ui = UI[lang]
+    if GUIDE_URL:
+        k = " · ".join(x for x in [GUIDE_PRICE, ui["guide_format"]] if x)
+        return (f'<a class="next" href="{esc(GUIDE_URL)}" rel="noopener"><span class="k">{esc(k)}</span>'
+                f'<span class="t">{esc(ui["guide_buy"])}</span></a>')
+    return "<p>" + esc(ui["guide_soon"]).replace("{contact}", contact_html(lang)) + "</p>"
 
 
 def contact_html(lang):
@@ -222,6 +252,8 @@ def render_body(page, cur_file):
 
     out = re.sub(r'href="@(\w+)"', internal, out)
     out = re.sub(r'<a href="(https?://[^"]+)"', r'<a href="\1" rel="noopener"', out)
+    if "{{guide_cta}}" in out:
+        out = out.replace("<p>{{guide_cta}}</p>", "{{guide_cta}}").replace("{{guide_cta}}", guide_cta_html(lang))
     out = out.replace("{{contact}}", contact_html(lang))
     return out
 
@@ -241,8 +273,8 @@ def head(page, cur_file, title, description, og_type="article"):
     lang = page["lang"]
     pid = page["id"]
     alts = "".join(
-        f'<link rel="alternate" hreflang="{l}" href="{BASE_URL}{url_of(l, pid)}">\n' for l in LANGS)
-    alts += f'<link rel="alternate" hreflang="x-default" href="{BASE_URL}{url_of("fr", pid)}">'
+        f'<link rel="alternate" hreflang="{l}" href="{BASE_URL}{url_of(l, pid)}">\n' for l in langs_of(pid))
+    alts += f'<link rel="alternate" hreflang="x-default" href="{BASE_URL}{url_of(default_lang(pid), pid)}">'
     return f"""<!doctype html>
 <html lang="{lang}">
 <head>
@@ -278,7 +310,7 @@ def header(page, cur_file):
     links = []
     for l in LANGS:
         cur = ' aria-current="true"' if l == lang else ""
-        links.append(f'<a href="{href(cur_file, l, pid)}" hreflang="{l}" lang="{l}"{cur} title="{UI[l]["lang_name"]}">{l.upper()}</a>')
+        links.append(f'<a href="{href(cur_file, l, pid if has(l, pid) else "home")}" hreflang="{l}" lang="{l}"{cur} title="{UI[l]["lang_name"]}">{l.upper()}</a>')
     return f"""<a class="skip" href="#main">{esc(ui['skip'])}</a>
 <header class="top wrap">
   <a class="brand" href="{href(cur_file, lang, 'home')}">{MARK_SVG}<span><b>prof</b> romandie</span></a>
@@ -326,7 +358,7 @@ def jsonld_article(page):
         "headline": page["title"],
         "description": page["description"],
         "inLanguage": lang,
-        "dateModified": CHECKED,
+        "dateModified": str(page.get("checked", CHECKED)),
         "mainEntityOfPage": f"{BASE_URL}{url_of(lang, page['id'])}",
         "author": {"@type": "Person", "@id": AUTHOR["id"], "name": AUTHOR["name"], "url": AUTHOR["url"]},
         "publisher": {"@type": "Organization", "name": "Prof Romandie"},
@@ -341,7 +373,7 @@ def render_article(page):
     body = render_body(page, cur_file)
     step = page.get("step")
     parts = [head(page, cur_file, page["seo_title"], page["description"]),
-             jsonld_article(page) if step else "",
+             jsonld_article(page) if step or page.get("article") else "",
              "</head>\n<body>\n", header(page, cur_file),
              '<main id="main" class="article">',
              f'<nav class="crumbs" aria-label="breadcrumb"><a href="{href(cur_file, lang, "home")}">{esc(ui["home"])}</a></nav>']
@@ -357,7 +389,7 @@ def render_article(page):
     if page.get("sources"):
         lis = "".join(f'<li><a href="{esc(s["url"])}" rel="noopener">{esc(s["title"])}</a></li>' for s in page["sources"])
         parts.append(f'<section class="sources" aria-labelledby="src-h"><h2 id="src-h">{esc(ui["sources"])}</h2>'
-                     f'<ol>{lis}</ol><p class="src-note">{esc(ui["sources_note"])}</p></section>')
+                     f'<ol>{lis}</ol><p class="src-note">{esc(page.get("sources_note", ui["sources_note"]))}</p></section>')
     if step:
         if step < len(ORDER):
             nxt = SITE[lang][ORDER[step]]
@@ -426,8 +458,8 @@ def sitemap():
     rows = []
     for lang in LANGS:
         for pid in SITE[lang]:
-            alts = "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{BASE_URL}{url_of(l, pid)}"/>' for l in LANGS)
-            alts += f'<xhtml:link rel="alternate" hreflang="x-default" href="{BASE_URL}{url_of("fr", pid)}"/>'
+            alts = "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{BASE_URL}{url_of(l, pid)}"/>' for l in langs_of(pid))
+            alts += f'<xhtml:link rel="alternate" hreflang="x-default" href="{BASE_URL}{url_of(default_lang(pid), pid)}"/>'
             rows.append(f"<url><loc>{BASE_URL}{url_of(lang, pid)}</loc><lastmod>{CHECKED}</lastmod>{alts}</url>")
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
             'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(rows) + "\n</urlset>\n")

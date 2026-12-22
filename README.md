@@ -32,3 +32,7 @@ Après chaque publication, le job `indexnow` du workflow signale les pages modif
 ## Contact
 
 L'adresse e-mail n'est jamais écrite dans le dépôt. Sans la variable `PR_CONTACT_EMAIL`, les pages renvoient vers l'adresse publiée sur pablocorreaprieto.ch. Pour afficher une adresse directe, créer la variable de dépôt `PR_CONTACT_EMAIL` (Settings, Secrets and variables, Actions, Variables).
+
+## Guide complet
+
+Les pages `guide` (page de vente) et `erreurs` (chapitre gratuit) existent en français et en anglais. Le guide lui-même n'est pas dans ce dépôt public. Tant que la variable de dépôt `PR_GUIDE_URL` est vide, la page de vente indique que le guide n'est pas encore en vente et renvoie vers le contact. Pour ouvrir la vente, créer `PR_GUIDE_URL` (lien de paiement) et, si besoin, `PR_GUIDE_PRICE` (par exemple `CHF 29`) dans Settings, Secrets and variables, Actions, Variables.

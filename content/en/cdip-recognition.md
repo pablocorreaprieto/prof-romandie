@@ -88,3 +88,5 @@ To teach French, the CDIP generally asks for a C2 language diploma. If your dipl
 - Prepare your C2 language diploma, or note the two-year deadline
 - Keep a PDF copy of everything you send
 :::
+
+Before you pay the fee, also read [the 13 mistakes that cost months](@erreurs).

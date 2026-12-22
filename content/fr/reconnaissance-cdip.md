@@ -88,3 +88,5 @@ Pour enseigner le français, la CDIP demande en général un diplôme de langue 
 - Préparer le diplôme de langue C2 ou noter la date limite des deux ans
 - Garder une copie PDF de tout ce qui part
 :::
+
+Avant de payer la taxe, lisez aussi [les 13 erreurs qui font perdre des mois](@erreurs).
