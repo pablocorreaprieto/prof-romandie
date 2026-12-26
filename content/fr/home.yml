@@ -7,7 +7,7 @@ stations:
   - id: cdip
     title: "Faire reconnaître son diplôme"
     fig: "CHF 800"
-    note: "4 mois au plus une fois le dossier complet (diplôme UE)"
+    note: "en général 4 mois une fois le dossier complet (diplôme UE)"
   - id: francais
     title: "Prouver son français"
     fig: "C2"

@@ -2,13 +2,12 @@
 id: erreurs
 article: true
 ai_note: false
-checked: 2026-12-22
+checked: 2026-12-26
 slug: reconnaissance-cdip-erreurs
 title: Reconnaissance CDIP, les 13 erreurs qui font perdre des mois
 seo_title: Reconnaissance CDIP, 13 erreurs qui retardent un diplôme d'enseignant étranger
 description: Apostille, titularisation, traductions, diplôme de langue, adresse en Suisse. Les erreurs qui bloquent une demande de reconnaissance à la CDIP, chacune avec sa source officielle.
-dek: Le délai officiel est de quatre mois. Il ne commence que lorsque le dossier est complet, et presque tout ce qui le retarde se joue avant le dépôt.
-sources_note: Liens consultés le 22 décembre 2026.
+dek: Le délai officiel est en général de quatre mois. Il ne commence que lorsque le dossier est complet, et presque tout ce qui le retarde se joue avant le dépôt.
 sources:
   - title: CDIP, diplômes étrangers, procédure en cinq étapes et contact
     url: https://www.edk.ch/fr/themes/reconnaissance-des-diplomes/diplomes-etrangers
@@ -71,7 +70,7 @@ La décision est envoyée à une adresse postale en Suisse, qui doit pouvoir rec
 
 ### 10. Compter quatre mois à partir du dépôt
 
-Pour un diplôme de l'UE, il faut compter environ quatre mois à partir du dépôt de la demande ==complète==. Tant qu'une pièce manque, le délai ne court pas. Et si les pièces n'arrivent pas dans les deux ans, la procédure est close ([règlement de la CDIP, art. 10](https://edudoc.ch/record/38161/files/AK_ausl_Ausbild_f.pdf)).
+Pour un diplôme de l'UE, il faut compter environ quatre mois à partir du dépôt de la demande ==complète==. Tant qu'une pièce manque, le délai ne court pas. Et si les pièces n'arrivent pas dans les deux ans, la procédure est close, sauf prolongation justifiée d'un an au plus ([règlement de la CDIP, art. 10](https://edudoc.ch/record/38161/files/AK_ausl_Ausbild_f.pdf)).
 
 :::exp
 J'ai déposé ma demande le 24 juin 2025, avec un diplôme espagnol de maître primaire. La décision porte la date du 28 mai 2026. Onze mois.
@@ -81,7 +80,7 @@ J'ai déposé ma demande le 24 juin 2025, avec un diplôme espagnol de maître p
 
 ### 11. Présenter une attestation d'université ou un test en ligne
 
-La CDIP demande un diplôme officiel de niveau C2 en français, en allemand ou en italien, qui évalue les quatre compétences. Une attestation C2 délivrée par une université ne suffit pas, et les tests en ligne sont refusés ([aide-mémoire sur les langues](https://edudoc.ch/record/216238/files/aide-memoire-langue-f.pdf)).
+La CDIP demande un diplôme officiel de niveau C2 en français, en allemand ou en italien, qui évalue les quatre compétences. Une attestation C2 délivrée par une université ne suffit pas ([aide-mémoire sur les langues](https://edudoc.ch/record/216238/files/aide-memoire-langue-f.pdf)), et les tests en ligne sont refusés ([questions fréquentes de la CDIP](https://www.edk.ch/fr/themes/reconnaissance-des-diplomes/diplomes-etrangers/haeufig-gestellte-fragen-faq-zur-auslaendischen-diplomanerkennung-fr)).
 
 ### 12. Laisser passer les deux ans
 

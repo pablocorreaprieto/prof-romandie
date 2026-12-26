@@ -7,6 +7,8 @@ seo_title: "Homologar el título de maestro en Suiza (CDIP)"
 description: "Tasa, plazos, idioma y medidas compensatorias. Cómo reconoce la CDIP un título de docente extranjero, con las fuentes oficiales y un caso real."
 dek: "En Suiza no se habla de homologación sino de reconocimiento. Lo que cuesta, lo que tarda y lo que no garantiza."
 read_min: 7
+checked: 2026-12-26
+sources_note: "Enlaces consultados el 26 de diciembre de 2026, salvo el del ministerio español, que no se abría ese día (última comprobación, 15 de noviembre de 2026)."
 sources:
   - title: "CDIP, nota informativa sobre la solicitud de reconocimiento de un título de docente extranjero (29.11.2022, en francés)"
     url: https://edudoc.ch/record/209282/files/mb_allgemein_ausl_lehrdipl_f.pdf
@@ -14,6 +16,8 @@ sources:
     url: https://edudoc.ch/record/216238/files/aide-memoire-langue-f.pdf
   - title: "CDIP, títulos extranjeros: portal en línea y lista de documentos (en francés)"
     url: https://www.cdip.ch/fr/themes/reconnaissance-des-diplomes/diplomes-etrangers
+  - title: "CDIP, preguntas frecuentes sobre el reconocimiento de títulos extranjeros (en francés)"
+    url: https://www.edk.ch/fr/themes/reconnaissance-des-diplomes/diplomes-etrangers/haeufig-gestellte-fragen-faq-zur-auslaendischen-diplomanerkennung-fr
   - title: "Ministerio de Ciencia, Innovación y Universidades, Certificado de Conformidad según la Directiva 2005/36/CE"
     url: https://www.ciencia.gob.es/Universidades/AcreditacionUE.html
   - title: "Cantón de Vaud, presentar una candidatura en la enseñanza obligatoria (en francés)"
@@ -26,8 +30,8 @@ sources:
 
 :::bref
 - La CDIP, en Berna, examina los títulos de docente obtenidos en el extranjero. Su decisión vale en todos los cantones.
-- La tasa es de ==CHF&nbsp;800== para un título de la UE o de la AELC y de ==CHF&nbsp;1000== para el resto, según la nota de 2022.
-- Para un título de la UE, el examen dura ==cuatro meses como máximo== desde que el expediente está completo.
+- La tasa es de ==CHF&nbsp;800== para un título de la UE, de la AELC o del Reino Unido y de ==CHF&nbsp;1000== para el resto.
+- Para un título de la UE, calcula ==en general cuatro meses== desde que el expediente está completo.
 - El reconocimiento no caduca, pero no te da derecho a ningún puesto.
 :::
 
@@ -53,13 +57,13 @@ La lista de documentos y el enlace al portal están en la [página de títulos e
 
 ## Lo que cuesta
 
-La nota del 29 de noviembre de 2022 fija la tasa en ==CHF&nbsp;800== para un título obtenido en un Estado de la UE o de la AELC y en ==CHF&nbsp;1000== para un título de otro país. El documento tiene unos años, así que comprueba el importe el día que presentes la solicitud.
+La CDIP cobra ==CHF&nbsp;800== por un título de la UE, de la AELC o del Reino Unido y ==CHF&nbsp;1000== por un título de otro país ([preguntas frecuentes de la CDIP](https://www.edk.ch/fr/themes/reconnaissance-des-diplomes/diplomes-etrangers/haeufig-gestellte-fragen-faq-zur-auslaendischen-diplomanerkennung-fr)). Comprueba el importe el día que presentes la solicitud.
 
 Además corren de tu cuenta las traducciones y legalizaciones de tus documentos, y el coste de las posibles medidas compensatorias, que factura directamente la institución que las organiza.
 
 ## Cuánto tarda
 
-Para un título de un Estado de la UE, el examen dura ==cuatro meses como máximo== desde que el expediente completo llega a la secretaría de la CDIP. Para los demás países, la CDIP avisa de que el plazo puede ser bastante más largo.
+Para un título de un Estado de la UE, calcula ==en general cuatro meses== desde que el expediente completo llega a la secretaría de la CDIP. Es la duración habitual, no un máximo garantizado. Para los demás países, la CDIP avisa de que la espera puede ser bastante más larga ([preguntas frecuentes de la CDIP](https://www.edk.ch/fr/themes/reconnaissance-des-diplomes/diplomes-etrangers/haeufig-gestellte-fragen-faq-zur-auslaendischen-diplomanerkennung-fr)).
 
 La palabra clave es «completo». Mientras falte un papel, el plazo no empieza.
 
@@ -83,7 +87,7 @@ Ten presente lo que aclara la propia CDIP: el reconocimiento se refiere a tu tí
 
 ## Si tu título es de fuera de la UE
 
-Si estudiaste en Latinoamérica o en otro país fuera de la UE y de la AELC, cambian varias cosas. La tasa es de CHF&nbsp;1000, el plazo puede ser bastante más largo y, salvo que ya trabajes en Suiza en un puesto que exija el reconocimiento, tendrás que presentar el diploma de idioma desde el principio ([nota sobre idiomas](https://edudoc.ch/record/216238/files/aide-memoire-langue-f.pdf)). Lo del permiso de trabajo está en el [paso 5](@permis).
+Si estudiaste en Latinoamérica o en otro país fuera de la UE y de la AELC, cambian varias cosas. La tasa es de CHF&nbsp;1000, el plazo puede ser bastante más largo y, por regla general, hay que presentar el diploma de idioma junto con la solicitud. Tienes los dos años de margen si tu nacionalidad es suiza, de un país de la UE o de la AELC o británica, si ya trabajas en Suiza en un puesto que exige el reconocimiento o si tienes un estatuto S ([paso 2](@francais)). Lo del permiso de trabajo está en el [paso 5](@permis).
 
 ## Y el idioma
 
@@ -98,3 +102,5 @@ Para enseñar francés, la CDIP suele exigir un diploma de idioma de nivel C2. S
 - Preparar el diploma de francés C2 o apuntar la fecha límite de los dos años
 - Guardar una copia en PDF de todo lo que envías
 :::
+
+Antes de pagar la tasa, lee también [los 13 errores que hacen perder meses](@erreurs).

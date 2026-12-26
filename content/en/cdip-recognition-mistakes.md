@@ -2,13 +2,12 @@
 id: erreurs
 article: true
 ai_note: false
-checked: 2026-12-22
+checked: 2026-12-26
 slug: cdip-recognition-mistakes
 title: CDIP recognition, the 13 mistakes that cost months
 seo_title: CDIP recognition, 13 mistakes that delay a foreign teaching diploma in Switzerland
 description: Apostille, full qualification, translations, language diploma, Swiss address. The mistakes that stall a CDIP recognition application, each with its official source.
-dek: The official timeline is four months. It only starts once the file is complete, and almost everything that delays it happens before you file.
-sources_note: Links checked on 22 December 2026.
+dek: The official timeline is usually four months. It only starts once the file is complete, and almost everything that delays it happens before you file.
 sources:
   - title: CDIP, foreign diplomas, five-step procedure and contact (in French)
     url: https://www.edk.ch/fr/themes/reconnaissance-des-diplomes/diplomes-etrangers
@@ -71,7 +70,7 @@ The decision is sent to a postal address in Switzerland, which must be able to r
 
 ### 10. Counting four months from the day you file
 
-For an EU diploma, allow about four months from the filing of the ==complete== application. As long as a document is missing, the clock does not run. And if the documents do not arrive within two years, the procedure is closed ([CDIP regulation, art. 10](https://edudoc.ch/record/38161/files/AK_ausl_Ausbild_f.pdf)).
+For an EU diploma, allow about four months from the filing of the ==complete== application. As long as a document is missing, the clock does not run. And if the documents do not arrive within two years, the procedure is closed, unless a justified extension of one year at most is granted ([CDIP regulation, art. 10](https://edudoc.ch/record/38161/files/AK_ausl_Ausbild_f.pdf)).
 
 :::exp
 I filed on 24 June 2025, with a Spanish primary teaching diploma. My decision is dated 28 May 2026. Eleven months.
@@ -81,7 +80,7 @@ I filed on 24 June 2025, with a Spanish primary teaching diploma. My decision is
 
 ### 11. Presenting a university certificate or an online test
 
-The CDIP asks for an official C2 diploma in French, German or Italian that assesses all four skills. A C2 certificate issued by a university is not enough, and online tests are refused ([information sheet on languages](https://edudoc.ch/record/216238/files/aide-memoire-langue-f.pdf)).
+The CDIP asks for an official C2 diploma in French, German or Italian that assesses all four skills. A C2 certificate issued by a university is not enough ([information sheet on languages](https://edudoc.ch/record/216238/files/aide-memoire-langue-f.pdf)), and online tests are refused ([CDIP, frequently asked questions](https://www.edk.ch/fr/themes/reconnaissance-des-diplomes/diplomes-etrangers/haeufig-gestellte-fragen-faq-zur-auslaendischen-diplomanerkennung-fr)).
 
 ### 12. Letting the two years run out
 

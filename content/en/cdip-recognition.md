@@ -7,6 +7,7 @@ seo_title: CDIP recognition of a foreign teaching diploma
 description: Fee, processing time, language and compensation measures. How the CDIP recognises a teaching diploma from abroad, based on the official texts.
 dek: Swiss recognition is the first door. What it costs, how long it takes and what it does not guarantee.
 read_min: 6
+checked: 2026-12-26
 sources:
   - title: CDIP, fact sheet on applying for recognition of a foreign teaching diploma (29.11.2022, in French)
     url: https://edudoc.ch/record/209282/files/mb_allgemein_ausl_lehrdipl_f.pdf
@@ -14,6 +15,8 @@ sources:
     url: https://edudoc.ch/record/216238/files/aide-memoire-langue-f.pdf
   - title: CDIP, foreign diplomas, online portal and document checklist
     url: https://www.cdip.ch/fr/themes/reconnaissance-des-diplomes/diplomes-etrangers
+  - title: CDIP, frequently asked questions on the recognition of foreign diplomas (in French)
+    url: https://www.edk.ch/fr/themes/reconnaissance-des-diplomes/diplomes-etrangers/haeufig-gestellte-fragen-faq-zur-auslaendischen-diplomanerkennung-fr
   - title: Canton of Vaud, applying to teach in compulsory schooling (in French)
     url: https://www.vd.ch/formation/espace-enseignement/postuler
   - title: CIIP, cycle 2 of the Plan d'études romand (in French)
@@ -24,8 +27,8 @@ sources:
 
 :::bref
 - The CDIP, in Bern, examines teaching diplomas obtained abroad. Its decision is valid in every canton.
-- The fee is ==CHF&nbsp;800== for a diploma from the EU or EFTA and ==CHF&nbsp;1000== for any other country, according to the 2022 fact sheet.
-- For an EU diploma, the review takes ==four months at most== once the file is complete.
+- The fee is ==CHF&nbsp;800== for a diploma from the EU, EFTA or the United Kingdom and ==CHF&nbsp;1000== for any other country.
+- For an EU or UK diploma, allow ==about four months== once the file is complete.
 - Recognition does not expire, but it does not entitle you to a job.
 :::
 
@@ -47,13 +50,13 @@ The document checklist and the link to the portal are on the [CDIP's foreign dip
 
 ## What it costs
 
-The fact sheet of 29 November 2022 sets the fee at ==CHF&nbsp;800== for a diploma from an EU or EFTA state and ==CHF&nbsp;1000== for a diploma from any other country. It does not name the United Kingdom, which left the EU in 2020, so check which fee the portal shows for a UK diploma. The document is a few years old, so check the amount on the day you apply anyway.
+The CDIP charges ==CHF&nbsp;800== for a diploma from the EU, EFTA or the United Kingdom and ==CHF&nbsp;1000== for a diploma from any other country ([CDIP, frequently asked questions](https://www.edk.ch/fr/themes/reconnaissance-des-diplomes/diplomes-etrangers/haeufig-gestellte-fragen-faq-zur-auslaendischen-diplomanerkennung-fr)). Check the amount shown on the day you apply.
 
 Other costs are yours too. There are translations and certified copies of your documents, then the cost of any compensation measures, billed directly by the institution that runs them.
 
 ## How long it takes
 
-For a diploma from an EU state, the review takes ==four months at most== from the moment the complete file reaches the CDIP secretariat. For other countries, the CDIP warns that it can take considerably longer.
+For a diploma from an EU state, allow ==four months as a rule== from the moment the complete file reaches the CDIP secretariat. That is the usual time, not a guaranteed maximum. The CDIP also gives four months for a UK diploma. For other countries, it warns that the wait can be considerably longer ([CDIP, frequently asked questions](https://www.edk.ch/fr/themes/reconnaissance-des-diplomes/diplomes-etrangers/haeufig-gestellte-fragen-faq-zur-auslaendischen-diplomanerkennung-fr)).
 
 The word that matters is "complete". As long as a document is missing, the clock does not start.
 
@@ -77,7 +80,7 @@ Keep in mind what the CDIP points out. Recognition concerns your qualification. 
 
 ## And the language
 
-To teach French, the CDIP generally asks for a C2 language diploma. If your diploma is from the EU, EFTA or the United Kingdom, you can provide it during the procedure, within two years of applying ([language fact sheet](https://edudoc.ch/record/216238/files/aide-memoire-langue-f.pdf)). Everything is explained in [step 2](@francais).
+To teach French, the CDIP generally asks for a C2 language diploma. If your diploma is from the EU, EFTA or the United Kingdom, you can provide it during the procedure, within two years of applying ([language fact sheet](https://edudoc.ch/record/216238/files/aide-memoire-langue-f.pdf)). Other situations give you the same right, Swiss nationality or status S for example. Everything is explained in [step 2](@francais).
 
 ## Before you apply
 

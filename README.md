@@ -10,7 +10,7 @@ python3 build.py --preview   # aperçu dans preview/, liens relatifs
 python3 build.py             # site final dans site/
 ```
 
-Les contenus sont dans `content/<langue>/` (Markdown avec en-tête YAML, et `home.yml` pour l'accueil). Après une nouvelle vérification des sources officielles, changer `CHECKED` dans `build.py`.
+Les contenus sont dans `content/<langue>/` (Markdown avec en-tête YAML, et `home.yml` pour l'accueil). Après une nouvelle vérification des sources officielles d'une page, mettre la date dans `checked:` en tête de cette page. Elle s'affiche sur la page et dans son pied de page, et part dans le plan du site. Les pages sans `checked:` prennent la date `CHECKED` de `build.py`.
 
 ## Publier
 
@@ -35,4 +35,4 @@ L'adresse e-mail n'est jamais écrite dans le dépôt. Sans la variable `PR_CONT
 
 ## Guide complet
 
-Les pages `guide` (page de vente) et `erreurs` (chapitre gratuit) existent en français et en anglais. Le guide lui-même n'est pas dans ce dépôt public. Tant que la variable de dépôt `PR_GUIDE_URL` est vide, la page de vente indique que le guide n'est pas encore en vente et renvoie vers le contact. Pour ouvrir la vente, créer `PR_GUIDE_URL` (lien de paiement) et, si besoin, `PR_GUIDE_PRICE` (par exemple `CHF 29`) dans Settings, Secrets and variables, Actions, Variables.
+La page `guide` (page de vente) existe en français et en anglais, comme le guide. La page `erreurs` (chapitre gratuit) existe dans les quatre langues, et ses versions espagnole et italienne renvoient vers les deux pages de vente (lien `@fr:guide` ou `@en:guide` dans le Markdown). Le guide lui-même n'est pas dans ce dépôt public. Tant que la variable de dépôt `PR_GUIDE_URL` est vide, la page de vente indique que le guide n'est pas encore en vente et renvoie vers le contact. Pour ouvrir la vente, créer `PR_GUIDE_URL` (lien de paiement) et, si besoin, `PR_GUIDE_PRICE` (par exemple `CHF 29`) dans Settings, Secrets and variables, Actions, Variables.

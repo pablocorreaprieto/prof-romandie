@@ -1,6 +1,7 @@
 ---
 id: guide
 ai_note: false
+checked: 2026-12-22
 slug: complete-guide
 title: The complete guide, country by country and canton by canton
 seo_title: Complete guide to teaching in French-speaking Switzerland with a Spanish, French, Italian or Portuguese diploma

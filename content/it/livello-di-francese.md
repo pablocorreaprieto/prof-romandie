@@ -7,9 +7,12 @@ seo_title: Livello di francese per insegnare nella Svizzera romanda
 description: "La CDIP chiede in genere un C2 di francese. Quale documento vale, la regola dei due anni che ti fa partire prima e cosa chiede Ginevra in più."
 dek: "La CDIP chiede in genere un diploma C2. Quale documento vale, chi ne è esente e come non perdere sei mesi."
 read_min: 5
+checked: 2026-12-26
 sources:
   - title: "CDIP, promemoria sulle conoscenze linguistiche richieste (4.6.2025, in francese)"
     url: https://edudoc.ch/record/216238/files/aide-memoire-langue-f.pdf
+  - title: "CDIP, diplomi esteri, tappa 3 sui certificati di lingua (in francese)"
+    url: https://www.edk.ch/fr/themes/reconnaissance-des-diplomes/diplomes-etrangers
   - title: "CDIP, promemoria sulla domanda di riconoscimento (29.11.2022, in francese)"
     url: https://edudoc.ch/record/209282/files/mb_allgemein_ausl_lehrdipl_f.pdf
   - title: "ZHAW, test di lingua per insegnanti (CDIP)"
@@ -57,7 +60,8 @@ La mia lingua madre è lo spagnolo. La mia laurea ha una menzione in francese li
 
 - il tuo titolo di insegnante è stato rilasciato da uno Stato dell'UE, dell'AELS o dal Regno Unito,
 - hai la cittadinanza svizzera o quella di uno Stato dell'UE, dell'AELS o del Regno Unito,
-- il tuo titolo è di un altro paese, ma occupi già in Svizzera un posto che richiede il riconoscimento della CDIP.
+- il tuo titolo è di un altro paese, ma occupi già in Svizzera un posto che richiede il riconoscimento della CDIP,
+- hai un permesso di soggiorno svizzero con statuto di protezione S. Il promemoria del 2025 non ne parla, ma la CDIP lo scrive nella sua [pagina dei diplomi esteri](https://www.edk.ch/fr/themes/reconnaissance-des-diplomes/diplomes-etrangers).
 
 :::warn
 Il termine di due anni non si proroga. Se viene superato la procedura si chiude, e il promemoria precisa che non sono possibili deroghe.

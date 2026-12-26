@@ -29,7 +29,7 @@ import yaml
 ROOT = Path(__file__).resolve().parent
 BASE_URL = (os.environ.get("PR_BASE_URL") or "https://profromandie.ch").rstrip("/")
 PATH_PREFIX = urlparse(BASE_URL).path.rstrip("/")  # "" on the own domain, "/prof-romandie" on GitHub Pages
-CHECKED = "2026-11-15"                # date the official sources were last checked
+CHECKED = "2026-11-15"                # last check of the sources, for pages without their own "checked" date
 LANGS = [l for l in ["fr", "en", "es", "it"] if (ROOT / "content" / l / "home.yml").exists()]
 PREVIEW = "--preview" in sys.argv
 OUT = ROOT / ("preview" if PREVIEW else "site")
@@ -51,10 +51,10 @@ UI = {
     "fr": {
         "locale": "fr_CH", "lang_name": "Français", "brand_tag": "enseigner en Suisse romande",
         "home": "Accueil", "skip": "Aller au contenu", "step": "Étape {n} sur 5",
-        "steps_aria": "Les cinq étapes", "verified": "Sources vérifiées le 15 novembre 2026",
+        "steps_aria": "Les cinq étapes", "verified": "Sources vérifiées le {d}",
         "read": "Lecture {n} min", "bref": "En bref", "exp": "Mon expérience", "warn": "Attention",
         "next": "Étape suivante", "back_home": "Revenir au parcours complet",
-        "sources": "Sources officielles", "sources_note": "Liens consultés le 15 novembre 2026.",
+        "sources": "Sources officielles", "sources_note": "Liens consultés le {d}.",
         "about": "Qui écrit", "legal": "Mentions légales", "langs_aria": "Langue",
         "check_note": "Cette liste est la mienne, pas une liste officielle. Les cases cochées restent enregistrées dans votre navigateur.",
         "foot_note": "Ce guide donne une information générale. Pour votre cas précis, la décision de l'autorité compétente fait foi.",
@@ -68,10 +68,10 @@ UI = {
     "en": {
         "locale": "en_GB", "lang_name": "English", "brand_tag": "teaching in French-speaking Switzerland",
         "home": "Home", "skip": "Skip to content", "step": "Step {n} of 5",
-        "steps_aria": "The five steps", "verified": "Sources checked on 15 November 2026",
+        "steps_aria": "The five steps", "verified": "Sources checked on {d}",
         "read": "{n} min read", "bref": "In short", "exp": "My experience", "warn": "Watch out",
         "next": "Next step", "back_home": "Back to all the steps",
-        "sources": "Official sources", "sources_note": "Links checked on 15 November 2026.",
+        "sources": "Official sources", "sources_note": "Links checked on {d}.",
         "about": "Who writes this", "legal": "Legal notice", "langs_aria": "Language",
         "check_note": "This is my list, not an official one. The boxes you tick stay saved in your browser.",
         "foot_note": "This guide gives general information. For your own case, the decision of the competent authority prevails.",
@@ -85,10 +85,10 @@ UI = {
     "es": {
         "locale": "es_ES", "lang_name": "Español", "brand_tag": "dar clase en la Suiza francófona",
         "home": "Inicio", "skip": "Saltar al contenido", "step": "Paso {n} de 5",
-        "steps_aria": "Los cinco pasos", "verified": "Fuentes comprobadas el 15 de noviembre de 2026",
+        "steps_aria": "Los cinco pasos", "verified": "Fuentes comprobadas el {d}",
         "read": "Lectura de {n} min", "bref": "En breve", "exp": "Mi experiencia", "warn": "Atención",
         "next": "Siguiente paso", "back_home": "Volver al recorrido completo",
-        "sources": "Fuentes oficiales", "sources_note": "Enlaces consultados el 15 de noviembre de 2026.",
+        "sources": "Fuentes oficiales", "sources_note": "Enlaces consultados el {d}.",
         "about": "Quién escribe", "legal": "Aviso legal", "langs_aria": "Idioma",
         "check_note": "Es mi lista, no una lista oficial. Las casillas marcadas se guardan en tu navegador.",
         "foot_note": "Esta guía da información general. Para tu caso concreto, manda la decisión de la autoridad competente.",
@@ -96,14 +96,16 @@ UI = {
         "nf_title": "Página no encontrada", "photo_alt": "Pablo Correa Prieto",
         "no_contact": "la dirección publicada en {link}",
         "contact_url": "https://pablocorreaprieto.ch/es/#contact",
+        "guide_buy": "Comprar la guía completa", "guide_format": "PDF, en francés y en inglés",
+        "guide_soon": "La guía completa todavía no está a la venta. Escríbeme a {contact} y te aviso el día que salga.",
     },
     "it": {
         "locale": "it_IT", "lang_name": "Italiano", "brand_tag": "insegnare nella Svizzera romanda",
         "home": "Pagina iniziale", "skip": "Vai al contenuto", "step": "Tappa {n} di 5",
-        "steps_aria": "Le cinque tappe", "verified": "Fonti verificate il 15 novembre 2026",
+        "steps_aria": "Le cinque tappe", "verified": "Fonti verificate il {d}",
         "read": "Lettura {n} min", "bref": "In breve", "exp": "La mia esperienza", "warn": "Attenzione",
         "next": "Tappa successiva", "back_home": "Torna al percorso completo",
-        "sources": "Fonti ufficiali", "sources_note": "Link consultati il 15 novembre 2026.",
+        "sources": "Fonti ufficiali", "sources_note": "Link consultati il {d}.",
         "about": "Chi scrive", "legal": "Note legali", "langs_aria": "Lingua",
         "check_note": "È la mia lista, non una lista ufficiale. Le caselle spuntate restano salvate nel tuo browser.",
         "foot_note": "Questa guida dà informazioni generali. Per il tuo caso concreto fa fede la decisione dell'autorità competente.",
@@ -111,10 +113,32 @@ UI = {
         "nf_title": "Pagina non trovata", "photo_alt": "Pablo Correa Prieto",
         "no_contact": "l’indirizzo pubblicato su {link}",
         "contact_url": "https://pablocorreaprieto.ch/#contact",
+        "guide_buy": "Acquista la guida completa", "guide_format": "PDF, in francese e in inglese",
+        "guide_soon": "La guida completa non è ancora in vendita. Scrivimi usando {contact} e ti avviso il giorno in cui esce.",
     },
 }
 
 ORDER = ["cdip", "francais", "poste", "salaire", "permis"]
+
+MONTHS = {
+    "fr": ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"],
+    "en": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
+    "es": ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"],
+    "it": ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"],
+}
+
+
+def checked_of(page):
+    """ISO date of the last check of this page's sources ("checked" in its front matter)."""
+    return str(page.get("checked", CHECKED))
+
+
+def long_date(lang, iso):
+    y, m, d = (int(x) for x in iso.split("-"))
+    first = {"fr": "1er", "it": "1°"}.get(lang, "1")
+    day = first if d == 1 else str(d)
+    month = MONTHS[lang][m - 1]
+    return f"{day} de {month} de {y}" if lang == "es" else f"{day} {month} {y}"
 
 
 # --------------------------------------------------------------------------- content
@@ -248,9 +272,11 @@ def render_body(page, cur_file):
         out = out.replace(f"<p><!--BLOCK{i}--></p>", b).replace(f"<!--BLOCK{i}-->", b)
 
     def internal(m):
-        return f'href="{href(cur_file, lang, m.group(1))}"'
+        other = m.group(1)
+        extra = f' hreflang="{other}"' if other else ""
+        return f'href="{href(cur_file, other or lang, m.group(2))}"{extra}'
 
-    out = re.sub(r'href="@(\w+)"', internal, out)
+    out = re.sub(r'href="@(?:(\w\w):)?(\w+)"', internal, out)
     out = re.sub(r'<a href="(https?://[^"]+)"', r'<a href="\1" rel="noopener"', out)
     if "{{guide_cta}}" in out:
         out = out.replace("<p>{{guide_cta}}</p>", "{{guide_cta}}").replace("{{guide_cta}}", guide_cta_html(lang))
@@ -326,7 +352,7 @@ def footer(page, cur_file):
   <div class="wrap foot-in">
     <p class="foot-brand"><a class="brand" href="{href(cur_file, lang, 'home')}">{MARK_SVG}<span><b>prof</b> romandie</span></a><span class="tag">{esc(ui['brand_tag'])}</span></p>
     <p class="foot-links"><a href="{href(cur_file, lang, 'about')}">{esc(ui['about'])}</a><a href="{href(cur_file, lang, 'legal')}">{esc(ui['legal'])}</a></p>
-    <p class="foot-note">{esc(ui['foot_note'])}<span class="ok">{CHECK_SVG}{esc(ui['verified'])}</span></p>
+    <p class="foot-note">{esc(ui['foot_note'])}<span class="ok">{CHECK_SVG}{esc(ui['verified'].format(d=long_date(lang, checked_of(page))))}</span></p>
   </div>
 </footer>
 <script src="{asset(cur_file, 'site.js')}" defer></script>
@@ -358,7 +384,7 @@ def jsonld_article(page):
         "headline": page["title"],
         "description": page["description"],
         "inLanguage": lang,
-        "dateModified": str(page.get("checked", CHECKED)),
+        "dateModified": checked_of(page),
         "mainEntityOfPage": f"{BASE_URL}{url_of(lang, page['id'])}",
         "author": {"@type": "Person", "@id": AUTHOR["id"], "name": AUTHOR["name"], "url": AUTHOR["url"]},
         "publisher": {"@type": "Organization", "name": "Prof Romandie"},
@@ -383,13 +409,13 @@ def render_article(page):
     if page.get("dek"):
         parts.append(f'<p class="dek">{esc(page["dek"])}</p>')
     if step:
-        parts.append(f'<p class="meta"><span class="ok">{CHECK_SVG}{esc(ui["verified"])}</span>'
+        parts.append(f'<p class="meta"><span class="ok">{CHECK_SVG}{esc(ui["verified"].format(d=long_date(lang, checked_of(page))))}</span>'
                      f'<span>{esc(ui["read"].format(n=page["read_min"]))}</span></p>')
     parts.append(f'<div class="prose">{body}</div>')
     if page.get("sources"):
         lis = "".join(f'<li><a href="{esc(s["url"])}" rel="noopener">{esc(s["title"])}</a></li>' for s in page["sources"])
         parts.append(f'<section class="sources" aria-labelledby="src-h"><h2 id="src-h">{esc(ui["sources"])}</h2>'
-                     f'<ol>{lis}</ol><p class="src-note">{esc(page.get("sources_note", ui["sources_note"]))}</p></section>')
+                     f'<ol>{lis}</ol><p class="src-note">{esc(page.get("sources_note") or ui["sources_note"].format(d=long_date(lang, checked_of(page))))}</p></section>')
     if step:
         if step < len(ORDER):
             nxt = SITE[lang][ORDER[step]]
@@ -460,7 +486,7 @@ def sitemap():
         for pid in SITE[lang]:
             alts = "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{BASE_URL}{url_of(l, pid)}"/>' for l in langs_of(pid))
             alts += f'<xhtml:link rel="alternate" hreflang="x-default" href="{BASE_URL}{url_of(default_lang(pid), pid)}"/>'
-            rows.append(f"<url><loc>{BASE_URL}{url_of(lang, pid)}</loc><lastmod>{CHECKED}</lastmod>{alts}</url>")
+            rows.append(f"<url><loc>{BASE_URL}{url_of(lang, pid)}</loc><lastmod>{checked_of(SITE[lang][pid])}</lastmod>{alts}</url>")
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
             'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(rows) + "\n</urlset>\n")
 

@@ -1,6 +1,7 @@
 ---
 id: guide
 ai_note: false
+checked: 2026-12-22
 slug: guide-complet
 title: Le guide complet, pays par pays et canton par canton
 seo_title: Guide complet pour enseigner en Suisse romande avec un diplôme espagnol, français, italien ou portugais

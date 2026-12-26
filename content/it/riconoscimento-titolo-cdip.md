@@ -7,6 +7,7 @@ seo_title: "Riconoscimento del titolo di insegnante in Svizzera (CDIP)"
 description: "Tassa, tempi, lingua e misure compensative. Come la CDIP riconosce un titolo di insegnante estero, con le fonti ufficiali e un caso reale."
 dek: "Il riconoscimento svizzero è la prima porta. Quanto costa, quanto dura e cosa non garantisce."
 read_min: 6
+checked: 2026-12-26
 sources:
   - title: "CDIP, promemoria sulla domanda di riconoscimento di un diploma d'insegnamento estero (29.11.2022, in francese)"
     url: https://edudoc.ch/record/209282/files/mb_allgemein_ausl_lehrdipl_f.pdf
@@ -14,6 +15,8 @@ sources:
     url: https://edudoc.ch/record/216238/files/aide-memoire-langue-f.pdf
   - title: "CDIP, diplomi esteri, portale online e lista dei documenti (in francese)"
     url: https://www.cdip.ch/fr/themes/reconnaissance-des-diplomes/diplomes-etrangers
+  - title: "CDIP, domande frequenti sul riconoscimento dei diplomi esteri (in francese)"
+    url: https://www.edk.ch/fr/themes/reconnaissance-des-diplomes/diplomes-etrangers/haeufig-gestellte-fragen-faq-zur-auslaendischen-diplomanerkennung-fr
   - title: "Canton Vaud, candidarsi nella scuola dell'obbligo (in francese)"
     url: https://www.vd.ch/formation/espace-enseignement/postuler
   - title: "CIIP, il ciclo 2 del Plan d'études romand (in francese)"
@@ -24,8 +27,8 @@ sources:
 
 :::bref
 - La CDIP, a Berna, esamina i titoli di insegnante ottenuti all'estero. La sua decisione vale in tutti i cantoni.
-- La tassa è di ==CHF&nbsp;800== per un titolo dell'UE o dell'AELS e di ==CHF&nbsp;1000== per gli altri paesi, secondo il promemoria del 2022.
-- Per un titolo dell'UE, l'esame dura ==al massimo quattro mesi== una volta completo il dossier.
+- La tassa è di ==CHF&nbsp;800== per un titolo dell'UE, dell'AELS o del Regno Unito e di ==CHF&nbsp;1000== per gli altri paesi.
+- Per un titolo dell'UE, calcola ==in genere quattro mesi== una volta completo il dossier.
 - Il riconoscimento non scade, ma non dà diritto a nessun posto.
 :::
 
@@ -51,13 +54,13 @@ La lista dei documenti e il link al portale sono sulla [pagina dei diplomi ester
 
 ## Quanto costa
 
-Il promemoria del 29 novembre 2022 fissa la tassa a ==CHF&nbsp;800== per un titolo ottenuto in uno Stato dell'UE o dell'AELS e a ==CHF&nbsp;1000== per un titolo di un altro paese. Il documento ha qualche anno, quindi verifica l'importo il giorno in cui presenti la domanda.
+La CDIP chiede ==CHF&nbsp;800== per un titolo dell'UE, dell'AELS o del Regno Unito e ==CHF&nbsp;1000== per un titolo di un altro paese ([domande frequenti della CDIP](https://www.edk.ch/fr/themes/reconnaissance-des-diplomes/diplomes-etrangers/haeufig-gestellte-fragen-faq-zur-auslaendischen-diplomanerkennung-fr)). Verifica l'importo il giorno in cui presenti la domanda.
 
 Sono a tuo carico anche le traduzioni e le legalizzazioni dei documenti, oltre al costo di eventuali misure compensative, fatturato direttamente dall'istituto che le organizza.
 
 ## Quanto dura
 
-Per un titolo di uno Stato dell'UE, l'esame dura ==al massimo quattro mesi== da quando il dossier completo arriva alla segreteria della CDIP. Per gli altri paesi, la CDIP avverte che i tempi possono essere molto più lunghi.
+Per un titolo di uno Stato dell'UE, calcola ==in genere quattro mesi== da quando il dossier completo arriva alla segreteria della CDIP. È la durata abituale, non un massimo garantito. Per gli altri paesi, la CDIP avverte che l'attesa può essere molto più lunga ([domande frequenti della CDIP](https://www.edk.ch/fr/themes/reconnaissance-des-diplomes/diplomes-etrangers/haeufig-gestellte-fragen-faq-zur-auslaendischen-diplomanerkennung-fr)).
 
 La parola chiave è «completo». Finché manca un documento, il termine non parte.
 
@@ -81,7 +84,7 @@ Tieni presente quello che precisa la CDIP: il riconoscimento riguarda il tuo tit
 
 ## E la lingua
 
-Per insegnare il francese, la CDIP chiede in genere un diploma di lingua di livello C2. Se il tuo titolo viene dall'UE, dall'AELS o dal Regno Unito, puoi presentarlo durante la procedura, entro due anni dalla domanda ([promemoria sulle lingue](https://edudoc.ch/record/216238/files/aide-memoire-langue-f.pdf)). Tutto è spiegato nella [tappa 2](@francais).
+Per insegnare il francese, la CDIP chiede in genere un diploma di lingua di livello C2. Se il tuo titolo viene dall'UE, dall'AELS o dal Regno Unito, puoi presentarlo durante la procedura, entro due anni dalla domanda ([promemoria sulle lingue](https://edudoc.ch/record/216238/files/aide-memoire-langue-f.pdf)). Altre situazioni danno lo stesso diritto, per esempio la cittadinanza svizzera o uno statuto S. Tutto è spiegato nella [tappa 2](@francais).
 
 ## Prima di presentare la domanda
 
@@ -92,3 +95,5 @@ Per insegnare il francese, la CDIP chiede in genere un diploma di lingua di live
 - Preparare il diploma di francese C2 o segnare la scadenza dei due anni
 - Tenere una copia PDF di tutto quello che si invia
 :::
+
+Prima di pagare la tassa, leggi anche [i 13 errori che fanno perdere mesi](@erreurs).

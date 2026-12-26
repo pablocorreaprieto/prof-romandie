@@ -7,9 +7,12 @@ seo_title: Niveau de français pour enseigner en Suisse romande
 description: La CDIP exige en général un diplôme C2. Qui en est dispensé, quels documents comptent, la règle des deux ans et ce que demande Genève en plus.
 dek: La CDIP demande en général un diplôme C2. Qui en est dispensé, ce qui compte comme preuve et comment ne pas perdre six mois.
 read_min: 5
+checked: 2026-12-26
 sources:
   - title: CDIP, aide-mémoire sur les connaissances linguistiques requises (4.6.2025)
     url: https://edudoc.ch/record/216238/files/aide-memoire-langue-f.pdf
+  - title: CDIP, diplômes étrangers, étape 3 sur les attestations de langue
+    url: https://www.edk.ch/fr/themes/reconnaissance-des-diplomes/diplomes-etrangers
   - title: CDIP, aide-mémoire sur la demande de reconnaissance d'un diplôme d'enseignement étranger (29.11.2022)
     url: https://edudoc.ch/record/209282/files/mb_allgemein_ausl_lehrdipl_f.pdf
   - title: ZHAW, tests de langue pour les enseignants (CDIP)
@@ -24,7 +27,7 @@ sources:
 - Pour enseigner le français, la CDIP demande un diplôme de langue de niveau ==C2==.
 - Une attestation C2 délivrée par une université ne suffit pas.
 - Français langue maternelle et toute la scolarité obligatoire en région francophone, en général pas de diplôme à fournir.
-- Diplôme ou nationalité de l'UE, de l'AELE ou du Royaume-Uni, ==deux ans== pour fournir le C2 après le dépôt.
+- Diplôme ou nationalité de l'UE, de l'AELE ou du Royaume-Uni, ou statut S, ==deux ans== pour fournir le C2 après le dépôt.
 :::
 
 ## La règle de base
@@ -59,6 +62,7 @@ C'est le point le plus utile de l'aide-mémoire, et le plus strict. Dans certain
 - Le diplôme d'enseignement a été délivré par un État de l'UE, de l'AELE ou par le Royaume-Uni.
 - Vous avez la nationalité suisse ou celle d'un État de l'UE, de l'AELE ou du Royaume-Uni.
 - Votre diplôme vient d'un autre pays, mais vous occupez déjà en Suisse un poste qui exige la reconnaissance de la CDIP.
+- Vous avez un titre de séjour suisse avec le statut de protection S. L'aide-mémoire de 2025 n'en parle pas, mais la CDIP l'écrit sur sa [page des diplômes étrangers](https://www.edk.ch/fr/themes/reconnaissance-des-diplomes/diplomes-etrangers).
 
 :::warn
 Le délai de deux ans ne se prolonge pas. S'il est dépassé, la procédure est close, et l'aide-mémoire précise qu'aucune dérogation n'est possible.
