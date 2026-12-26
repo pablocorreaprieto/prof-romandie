@@ -7,7 +7,7 @@ stations:
   - id: cdip
     title: "Get your diploma recognised"
     fig: "CHF 800"
-    note: "4 months at most once the file is complete (EU diploma)"
+    note: "usually 4 months once the file is complete (EU diploma)"
   - id: francais
     title: "Prove your French"
     fig: "C2"

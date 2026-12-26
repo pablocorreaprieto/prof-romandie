@@ -7,7 +7,7 @@ stations:
   - id: cdip
     title: "Far riconoscere il titolo"
     fig: "CHF 800"
-    note: "al massimo 4 mesi con il dossier completo (titolo UE)"
+    note: "in genere 4 mesi con il dossier completo (titolo UE)"
   - id: francais
     title: "Dimostrare il francese"
     fig: "C2"

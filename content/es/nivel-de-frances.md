@@ -7,9 +7,12 @@ seo_title: Nivel de francés para ser maestro en Suiza
 description: "La CDIP suele exigir un C2 de francés. Qué documento vale, la regla de los dos años que te deja empezar antes y lo que pide Ginebra además."
 dek: "La CDIP suele exigir un diploma C2. Qué documento vale, quién está exento y cómo no perder seis meses."
 read_min: 5
+checked: 2026-12-26
 sources:
   - title: "CDIP, nota informativa sobre los conocimientos de idioma exigidos (4.6.2025, en francés)"
     url: https://edudoc.ch/record/216238/files/aide-memoire-langue-f.pdf
+  - title: "CDIP, títulos extranjeros, paso 3 sobre los certificados de idioma (en francés)"
+    url: https://www.edk.ch/fr/themes/reconnaissance-des-diplomes/diplomes-etrangers
   - title: "CDIP, nota informativa sobre la solicitud de reconocimiento (29.11.2022, en francés)"
     url: https://edudoc.ch/record/209282/files/mb_allgemein_ausl_lehrdipl_f.pdf
   - title: "ZHAW, pruebas de idioma para docentes (CDIP)"
@@ -53,7 +56,8 @@ Es lo más útil de la nota, y lo más estricto. En algunos casos puedes present
 
 - tu título de docente es de un Estado de la UE, de la AELC o del Reino Unido,
 - tienes la nacionalidad suiza o la de un Estado de la UE, de la AELC o del Reino Unido,
-- tu título es de otro país, pero ya ocupas en Suiza un puesto que exige el reconocimiento de la CDIP.
+- tu título es de otro país, pero ya ocupas en Suiza un puesto que exige el reconocimiento de la CDIP,
+- tienes un permiso de residencia suizo con estatuto de protección S. La nota de 2025 no lo menciona, pero la CDIP lo indica en su [página de títulos extranjeros](https://www.edk.ch/fr/themes/reconnaissance-des-diplomes/diplomes-etrangers).
 
 :::warn
 El plazo de dos años no se prorroga. Si se supera, el procedimiento se cierra, y la nota precisa que no hay excepciones.

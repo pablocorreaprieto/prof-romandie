@@ -7,9 +7,12 @@ seo_title: French level required to teach in Switzerland
 description: The CDIP generally requires a C2 diploma, but B2 for teachers of English at secondary level. Who is exempt, what counts as proof and the two-year rule.
 dek: The CDIP generally asks for a C2 diploma. Who is exempt, what counts as proof, why English teachers at secondary level are a special case and how not to lose six months.
 read_min: 5
+checked: 2026-12-26
 sources:
   - title: CDIP, fact sheet on the language skills required (4.6.2025, in French)
     url: https://edudoc.ch/record/216238/files/aide-memoire-langue-f.pdf
+  - title: CDIP, foreign diplomas, step 3 on language certificates (in French)
+    url: https://www.edk.ch/fr/themes/reconnaissance-des-diplomes/diplomes-etrangers
   - title: CDIP, fact sheet on applying for recognition of a foreign teaching diploma (29.11.2022, in French)
     url: https://edudoc.ch/record/209282/files/mb_allgemein_ausl_lehrdipl_f.pdf
   - title: ZHAW, language tests for teachers (CDIP, in German)
@@ -24,7 +27,7 @@ sources:
 - To teach French, the CDIP asks for a ==C2== language diploma.
 - If you only teach English (or another non-national language) at secondary level, ==B2== in a national language is enough.
 - A C2 attestation issued by a university does not count.
-- Diploma or nationality from the EU, EFTA or the UK, ==two years== to provide the language diploma after applying.
+- Diploma or nationality from the EU, EFTA or the UK, or status S, ==two years== to provide the language diploma after applying.
 :::
 
 ## The basic rule
@@ -63,6 +66,7 @@ This is the most useful point in the fact sheet, and the strictest. In some case
 - Your teaching diploma was issued by an EU or EFTA state or by the United Kingdom.
 - You hold Swiss nationality or that of an EU or EFTA state or the United Kingdom.
 - Your diploma is from another country, but you already hold a job in Switzerland that requires CDIP recognition.
+- You hold a Swiss residence permit with protection status S. The 2025 fact sheet does not mention it, but the CDIP says so on its [foreign diplomas page](https://www.edk.ch/fr/themes/reconnaissance-des-diplomes/diplomes-etrangers).
 
 :::warn
 The two-year deadline is not extended. If it passes, the procedure is closed, and the fact sheet states that no exception is possible.

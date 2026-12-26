@@ -7,6 +7,7 @@ seo_title: Reconnaissance CDIP d'un diplôme d'enseignant étranger
 description: Taxe, délais, langue et mesures de compensation. Comment la CDIP reconnaît un diplôme d'enseignant obtenu à l'étranger, d'après les textes officiels.
 dek: La reconnaissance suisse est la première porte. Ce qu'elle coûte, combien de temps elle prend et ce qu'elle ne garantit pas.
 read_min: 6
+checked: 2026-12-26
 sources:
   - title: CDIP, aide-mémoire sur la demande de reconnaissance d'un diplôme d'enseignement étranger (29.11.2022)
     url: https://edudoc.ch/record/209282/files/mb_allgemein_ausl_lehrdipl_f.pdf
@@ -14,6 +15,8 @@ sources:
     url: https://edudoc.ch/record/216238/files/aide-memoire-langue-f.pdf
   - title: CDIP, diplômes étrangers, portail en ligne et check-list des documents
     url: https://www.cdip.ch/fr/themes/reconnaissance-des-diplomes/diplomes-etrangers
+  - title: CDIP, questions fréquemment posées sur la reconnaissance des diplômes étrangers
+    url: https://www.edk.ch/fr/themes/reconnaissance-des-diplomes/diplomes-etrangers/haeufig-gestellte-fragen-faq-zur-auslaendischen-diplomanerkennung-fr
   - title: État de Vaud, postuler dans l'enseignement obligatoire
     url: https://www.vd.ch/formation/espace-enseignement/postuler
   - title: CIIP, le cycle 2 du Plan d'études romand
@@ -24,8 +27,8 @@ sources:
 
 :::bref
 - La CDIP, à Berne, examine les diplômes d'enseignement obtenus à l'étranger. Sa décision vaut dans tous les cantons.
-- La taxe est de ==CHF&nbsp;800== pour un diplôme de l'UE ou de l'AELE et de ==CHF&nbsp;1000== pour un autre pays, selon l'aide-mémoire de 2022.
-- Pour un diplôme de l'UE, l'examen dure ==quatre mois au plus== une fois le dossier complet.
+- La taxe est de ==CHF&nbsp;800== pour un diplôme de l'UE, de l'AELE ou du Royaume-Uni et de ==CHF&nbsp;1000== pour un autre pays.
+- Pour un diplôme de l'UE, comptez ==en général quatre mois== une fois le dossier complet.
 - La reconnaissance n'expire pas, mais elle ne donne droit à aucun poste.
 :::
 
@@ -47,13 +50,13 @@ La check-list des documents et le lien vers le portail se trouvent sur la [page 
 
 ## Ce que ça coûte
 
-L'aide-mémoire du 29 novembre 2022 fixe la taxe à ==CHF&nbsp;800== pour un diplôme obtenu dans un État de l'UE ou de l'AELE et à ==CHF&nbsp;1000== pour un diplôme d'un autre pays. Ce document a quelques années, alors vérifiez le montant affiché le jour où vous déposez.
+La CDIP demande ==CHF&nbsp;800== pour un diplôme de l'UE, de l'AELE ou du Royaume-Uni et ==CHF&nbsp;1000== pour un diplôme d'un autre pays ([questions fréquentes de la CDIP](https://www.edk.ch/fr/themes/reconnaissance-des-diplomes/diplomes-etrangers/haeufig-gestellte-fragen-faq-zur-auslaendischen-diplomanerkennung-fr)). Vérifiez le montant affiché le jour où vous déposez.
 
 D'autres frais restent à votre charge. Il y a les traductions et les légalisations de vos documents, puis le coût d'éventuelles mesures de compensation, facturé directement par l'institution qui les organise.
 
 ## Combien de temps
 
-Pour un diplôme d'un État de l'UE, l'examen prend ==quatre mois au plus== à partir du moment où le dossier complet est arrivé au secrétariat de la CDIP. Pour les autres pays, la CDIP prévient que le délai peut être nettement plus long.
+Pour un diplôme d'un État de l'UE, comptez ==en général quatre mois== à partir du moment où le dossier complet est arrivé au secrétariat de la CDIP. C'est une durée habituelle, pas un maximum garanti. La CDIP annonce aussi quatre mois pour un diplôme du Royaume-Uni. Pour les autres pays, elle prévient que l'attente peut être nettement plus longue ([questions fréquentes de la CDIP](https://www.edk.ch/fr/themes/reconnaissance-des-diplomes/diplomes-etrangers/haeufig-gestellte-fragen-faq-zur-auslaendischen-diplomanerkennung-fr)).
 
 Le mot qui compte est « complet ». Tant qu'une pièce manque, le délai ne commence pas.
 
@@ -77,7 +80,7 @@ Gardez en tête ce que précise la CDIP. La reconnaissance porte sur votre titre
 
 ## Et la langue
 
-Pour enseigner le français, la CDIP demande en général un diplôme de langue de niveau C2. Si votre diplôme vient de l'UE, de l'AELE ou du Royaume-Uni, vous pouvez le fournir en cours de procédure, dans les deux ans qui suivent le dépôt ([aide-mémoire sur les langues](https://edudoc.ch/record/216238/files/aide-memoire-langue-f.pdf)). Tout est expliqué dans [l'étape 2](@francais).
+Pour enseigner le français, la CDIP demande en général un diplôme de langue de niveau C2. Si votre diplôme vient de l'UE, de l'AELE ou du Royaume-Uni, vous pouvez le fournir en cours de procédure, dans les deux ans qui suivent le dépôt ([aide-mémoire sur les langues](https://edudoc.ch/record/216238/files/aide-memoire-langue-f.pdf)). D'autres situations donnent le même droit, par exemple la nationalité suisse ou un statut S. Tout est expliqué dans [l'étape 2](@francais).
 
 ## Avant de déposer
 
